@@ -1,0 +1,98 @@
+/* Albion Theme (Default) */
+[data-theme="albion"] {
+    --primary-color: #8B4513;
+    --secondary-color: #D2691E;
+    --accent-color: #CD853F;
+    --success-color: #228B22;
+    --warning-color: #FF8C00;
+    --danger-color: #DC143C;
+    
+    --bg-color: #1a1a1a;
+    --card-bg: #2d2d2d;
+    --text-color: #ffffff;
+    --text-secondary: #b0b0b0;
+    --border-color: #404040;
+    --shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    --gradient: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --primary-color: #3498db;
+    --secondary-color: #2980b9;
+    --accent-color: #34495e;
+    --success-color: #27ae60;
+    --warning-color: #f39c12;
+    --danger-color: #e74c3c;
+    
+    --bg-color: #1a1a1a;
+    --card-bg: #2d2d2d;
+    --text-color: #ffffff;
+    --text-secondary: #b0b0b0;
+    --border-color: #404040;
+    --shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    --gradient: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+}
+
+/* Light Theme */
+[data-theme="light"] {
+    --primary-color: #2c3e50;
+    --secondary-color: #3498db;
+    --accent-color: #ecf0f1;
+    --success-color: #27ae60;
+    --warning-color: #f39c12;
+    --danger-color: #e74c3c;
+    
+    --bg-color: #f8f9fa;
+    --card-bg: #ffffff;
+    --text-color: #2c3e50;
+    --text-secondary: #7f8c8d;
+    --border-color: #bdc3c7;
+    --shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    --gradient: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+}
+
+/* Royal Theme */
+[data-theme="royal"] {
+    --primary-color: #4B0082;
+    --secondary-color: #9370DB;
+    --accent-color: #8A2BE2;
+    --success-color: #32CD32;
+    --warning-color: #FFD700;
+    --danger-color: #FF4500;
+    
+    --bg-color: #0f0f23;
+    --card-bg: #1e1e3f;
+    --text-color: #ffffff;
+    --text-secondary: #a0a0c0;
+    --border-color: #3d3d5c;
+    --shadow: 0 8px 32px rgba(75, 0, 130, 0.3);
+    --gradient: linear-gradient(135deg, #4B0082 0%, #9370DB 100%);
+}
+
+/* Forest Theme */
+[data-theme="forest"] {
+    --primary-color: #228B22;
+    --secondary-color: #32CD32;
+    --accent-color: #006400;
+    --success-color: #228B22;
+    --warning-color: #FF8C00;
+    --danger-color: #DC143C;
+    
+    --bg-color: #0f1f0f;
+    --card-bg: #1e2f1e;
+    --text-color: #ffffff;
+    --text-secondary: #90b090;
+    --border-color: #2d4d2d;
+    --shadow: 0 8px 32px rgba(34, 139, 34, 0.3);
+    --gradient: linear-gradient(135deg, #228B22 0%, #32CD32 100%);
+}
+
+/* Theme transition */
+body {
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.header, .card, .stat-card, select, input, button {
+    transition: all 0.5s ease;
+}
